@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+temp_audio/
+tasks.db
+voice_*.mp3
+captured_once.jpg
+.DS_Store
